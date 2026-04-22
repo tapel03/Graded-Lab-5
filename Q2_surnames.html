@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Mr. Surname Blender</title>
+    <script type="text/javascript" src="Q2_surnames.js"></script>
+   
+</head>
+<body>
+
+    <h1>Mr. Surname Blender</h1>
+
+    <!-- Surname -->
+    <div>
+        <span>Surname:</span>
+        <input id="surname" type="text" size="20" placeholder="Enter surname" />
+    </div>
+
+    <!-- Font -->
+    <div>
+        <span>Font:</span>
+        <select id="font">
+            <option value="Arial">Arial</option>
+            <option value="Verdana">Verdana</option>
+            <option value="Comic Sans MS">Comic Sans MS</option>
+            <option value="Times New Roman">Times New Roman</option>
+        </select>
+    </div>
+
+    <!--radio buttons -->
+    <div>
+        <span>Position:</span>
+        <input id="sequential" name="pos" type="radio" value="seq" checked="checked" />Sequential
+        <input id="random" name="pos" type="radio" value="rand" /> Random
+        <input id="reverse" name="pos" type="radio" value="rev" /> Reverse
+    </div>
+
+    <!-- BlendNow btn -->
+    <div>
+        <span>Go:</span>
+        <button id="blend-btn">Blend Now</button>
+    </div>
+
+    <!-- Color -->
+    <div>
+        <span>Color:</span>
+        <select id="color-select">
+            <option value="Black">Black</option>
+            <option value="Red">Red</option>
+            <option value="Blue">Blue</option>
+            <option value="Green">Green</option>
+        </select>
+    </div>
+
+    <!-- Font size -->
+    <div>
+        <span>Font size:</span>
+        <input id="font-size-input" type="number" value="16" placeholder="font size" min="8" max="72" style="width:60px;" />
+        px
+    </div>
+
+    <!-- Applybtn-->
+    <div>
+        <span></span>
+        <button id="apply-btn">Apply Style</button>
+    </div>
+
+    <!-- Cplor pckr -->
+    <div>
+        <span>Pick color:</span>
+        <input id="color-picker" type="color" value="#000000" title="Pick a custom text color" />
+        <small style="color:#555;">(overrides color dropdown)</small>
+    </div>
+
+    <!--  spacing -->
+    <div>
+        <span>Spacing:</span>
+        <input id="spacing-slider" type="range" min="0" max="20" value="0" />
+        <span class="slider-label" id="spacing-value">0px</span>
+    </div>
+
+    <!-- Output -->
+    <div>
+        <span>Box size:</span>
+        <input id="size-slider" type="range" min="100" max="500" value="200" />
+        <span class="slider-label" id="size-value">200px</span>
+    </div>
+
+    <!-- Output area -->
+    <div id="output"></div>
+
+</body>
+ <style>
+body 
+{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #ffffff;
+    color: #222;
+}
+
+h1 
+{
+    font-size: 1.5em;
+    border: 2px solid #333;
+    display: inline-block;
+    padding: 6px 16px;
+    background: white;
+}
+
+div 
+{
+    margin: 8px 0;
+}
+
+span 
+{
+    display: inline-block;
+    width: 80px;
+    font-weight: normal;
+}
+
+select, input[type="text"], input[type="number"] 
+{
+    padding: 3px 6px;
+    font-size: 0.95em;
+}
+
+#blend-btn 
+{
+    padding: 5px 14px;
+    font-size: 0.95em;
+    background-color: #4CAF50; /* green */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+#blend-btn:hover 
+{
+    background-color: #2e7d32; /* darker green on hover */
+}
+#apply-btn 
+{
+    padding: 4px 12px;
+    font-size: 0.9em;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+        /* Output area */
+#output 
+{
+    position: relative;
+    width: 350px;
+    height: 200px;
+    border: 2px solid orange; 
+    background-color: #fff;
+    margin-top: 10px;
+    overflow: visible;
+}
+
+.slider-label
+{
+    font-size: 0.85em;
+    color: #555;
+    margin-left: 6px;
+}
+    </style>
+</html>

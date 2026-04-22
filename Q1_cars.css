@@ -1,0 +1,119 @@
+*
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body 
+{
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* "Vintage Cars" */
+h1 
+{
+    border: 2px solid #000;
+    padding: 8px 40px;
+    font-size: 1.7em;
+    font-weight: bold;
+}
+
+/*Subtitle paragraph */
+body > p 
+{
+    border: 2px solid #000;
+    padding: 5px 16px;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+
+#car-info 
+{
+    border: 2px solid #000;
+    padding: 16px;
+    width: 430px;
+    text-align: center;
+}
+
+
+#car-info h2 
+{
+    border: 2px solid #000;
+    padding: 10px 20px;
+    font-size: 1.4em;
+    font-weight: bold;
+    margin-bottom: 14px;
+    display: block;
+}
+
+/* Car image */
+#car-img 
+{
+    display: block;
+    margin: 0 auto;
+    width: 360px;
+    height: 280px;
+    object-fit: cover;
+}
+
+
+.hidden 
+{
+    display: none !important;
+}
+
+/* centered*/
+#guess-ui
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: 1em;
+}
+
+#make-list 
+{
+    padding: 3px 6px;
+    font-size: 1em;
+}
+
+/*Guess btn*/
+#guess-btn 
+{
+    padding: 3px 14px;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #f0f0f0;
+    border: 1px solid #555;
+    color: #000;
+}
+
+#guess-btn:hover:not(.disabled) 
+{
+    background-color: #ddd;
+}
+
+/*  state */
+#guess-btn.disabled 
+{
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+
+#guess-ui + div 
+{
+    text-align: center;
+    font-size: 1em;
+    line-height: 2.4;
+}
